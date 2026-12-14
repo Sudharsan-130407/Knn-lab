@@ -1,0 +1,6 @@
+{
+  "name": "KNN Lab — Nearest Neighbours Workbench",
+  "description": "Interactive k-nearest neighbours workbench for Sample Clothing Store A: scatter explorer, Euclidean distance calculator, test accuracy k-sweep, and Colab notebook export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
